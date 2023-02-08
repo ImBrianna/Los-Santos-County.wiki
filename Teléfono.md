@@ -2,7 +2,7 @@
 
 
 
-# Comandos
+## Comandos
 * /telefono 
 
 Con este comando podrás ver tu móvil, también puedes guardarlo o sacarlo cuándo quieras. EXTRA: puedes usar la tecla 'Y' si no deseas escribirlo.
