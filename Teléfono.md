@@ -1,7 +1,10 @@
 # Teléfono móvil
 
 <img align="left" width="300" height="300" src="https://i.imgur.com/vd32qzn.png">
-El sistema de teléfono, es el principal recurso utilizado por los usuarios a la hora de comunicarse, usar el sistema de anuncios o diversas utilidades. También hace poco se implementó un sistema de 'selfie', donde el usuario se podrá tomar una foto sin necesidad de instalar ningún mod ya qué el sistema se encarga de todo, el sistema es simple y trae sus propias instrucciones en un texto.
+
+***
+ El sistema de teléfono, es el principal recurso utilizado por los usuarios a la hora de comunicarse, usar el sistema de anuncios o diversas utilidades. También hace poco se implementó un sistema de 'selfie', donde el usuario se podrá tomar una foto sin necesidad de instalar ningún mod ya qué el sistema se encarga de todo, el sistema es simple y trae sus propias instrucciones en un texto.
+
 
 El teléfono tiene la responsabilidad de dar realismo al servidor, actuando como terminal móvil, dispositivo que, en OOC, se utiliza en para todo, pero principalmente el sistema está optimizado a través de **TextDraw** para qué el usuario pueda gozar de una gran comodidad a la hora de usarlo. También incluye sus propias acciones (/ame).
 <p>
