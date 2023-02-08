@@ -5,7 +5,7 @@ El sistema de teléfono, es el principal recurso utilizado por los usuarios a la
 
 El teléfono tiene la responsabilidad de dar realismo al servidor, actuando como terminal móvil, dispositivo que, en OOC, se utiliza en para todo, pero principalmente el sistema está optimizado a través de **TextDraw** para qué el usuario pueda gozar de una gran comodidad a la hora de usarlo. También incluye sus propias acciones (/ame).
 
-## ¿Dónde puedo comprarlo?
+### ¿Dónde puedo comprarlo?
 
 Podrás acceder a un teléfono móvil en cualquier 24/7, comprarlo a un usuario (rol), en algunas tiendas de empeño y tiendas electrónicas en todo Los Santos e negocios disponibles. 
 <p>
