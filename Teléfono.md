@@ -8,9 +8,6 @@ El teléfono tiene la responsabilidad de dar realismo al servidor, actuando como
 ## ¿Dónde puedo comprarlo?
 
 Podrás acceder a un teléfono móvil en cualquier 24/7, comprarlo a un usuario (rol), en algunas tiendas de empeño y tiendas electrónicas en todo Los Santos e negocios disponibles. 
-<p>
-</p>
-
 
 
 
